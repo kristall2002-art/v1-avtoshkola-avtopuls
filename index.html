@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#f0f8fe">
 <script>document.documentElement.classList.add('js');try{var _i=parseInt(localStorage.getItem('nb_fs2'),10),_f=[1,1.15,1.3,1.5][_i];if(_f)document.documentElement.style.setProperty('--fs',_f)}catch(e){}</script>
 <style id="hero-timing">:root{--hero-d:1.2s}</style>
-<link rel="preload" as="image" href="img/hero-poster.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-poster.jpg?v=20261224" fetchpriority="high">
 <!-- шрифты лежат внутри сайта: Google Fonts у российской аудитории режется -->
 <style>
 @font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/inter-400-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
@@ -888,8 +888,8 @@ html[data-hc] #about .sa-wide .h2{white-space:normal;overflow-wrap:anywhere}
 <!-- 1. HOME -->
     <section class="sec sec-hero active" id="home" data-title="nav_home">
       <div class="hero-bg" aria-hidden="true">
-        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg" disablepictureinpicture tabindex="-1"></video>
-        <script>(function(){var v=document.getElementById('heroVideo');if(!v)return;var c=navigator.connection;if((window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)||(c&&c.saveData)){v.removeAttribute('autoplay');return}v.src=(window.matchMedia&&matchMedia('(max-width:768px)').matches)?'img/hero-video-mobile.mp4':'img/hero-video.mp4'})();</script>
+        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="img/hero-poster.jpg?v=20261224" disablepictureinpicture tabindex="-1"></video>
+        <script>(function(){var v=document.getElementById('heroVideo');if(!v)return;var c=navigator.connection;if((window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)||(c&&c.saveData)){v.removeAttribute('autoplay');return}v.src=(window.matchMedia&&matchMedia('(max-width:768px)').matches)?'img/hero-video-mobile.mp4?v=20261224':'img/hero-video.mp4?v=20261224'})();</script>
         <canvas class="hero-clouds" id="heroClouds"></canvas>
       </div>
       <div class="sec-scroll"><div class="wrap">
