@@ -1851,7 +1851,7 @@ html[data-hc] #about .sa-wide .h2{white-space:normal;overflow-wrap:anywhere}
   function initMail() {
     initCopy();
     var box = $('#mailBox'); if (!box) return;
-    box.innerHTML = '<h3 id="mailTitle">Написать в автошколу</h3><div class="bk-opts wr-opts"><a class="bk-opt" href="sms:+79102732818"><svg class="ico"><use href="#ico-pen"/></svg><span><span>СМС</span><small>+7 (910) 273-28-18</small></span></a></div>' + mailHTML('M', false, '');
+    box.innerHTML = '<h3 id="mailTitle">Написать в автошколу</h3><div class="bk-opts wr-opts"><a class="bk-opt" href="https://t.me/+79102732818" target="_blank" rel="noopener"><svg class="ico"><use href="#ico-telegram"/></svg><span><span>Telegram</span><small>+7 (910) 273-28-18</small></span></a><a class="bk-opt" href="sms:+79102732818"><svg class="ico"><use href="#ico-pen"/></svg><span><span>СМС</span><small>+7 (910) 273-28-18</small></span></a></div>' + mailHTML('M', false, '');
     bindMailForm($('form', box));
   }
 
