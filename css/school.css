@@ -245,7 +245,7 @@ html[data-theme="dark"] .ac-tbl,html[data-theme="dark"] .ac-extra{background:rgb
 .acm-lbl{font:700 21px Inter,Arial,sans-serif;fill:rgba(255,255,255,.95)}
 html[data-theme="dark"] .acm-lbl{fill:rgba(255,255,255,.8)}
 @media (max-width:767px){
-  #contacts .vl-more,#contacts .vl-tel .addr-note:last-child{display:none}
+  #contacts .vl-more,#contacts .vl-tel .addr-note:not(:last-child){display:none}
   #contacts .vl-grp summary{padding:6px 0;font-size:14.5px;gap:7px}
   #contacts .vl-grp summary small{font-size:12px}
   #contacts .vl-ol{gap:2px;margin-bottom:6px}
